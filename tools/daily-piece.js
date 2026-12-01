@@ -57,7 +57,7 @@ function serve(dir) {
 
     if (style.mode === 'AMBIENT') await page.click('#btn-mode');
     if (style.loops === 'SLICES') await page.click('#btn-loops');
-    await page.selectOption('#sel-hop', String(style.hop));
+    await page.evaluate(h => setHop(h), style.hop);   // the hop control is a drawn button now (Nov 2026)
     await page.evaluate(s => ['reverb', 'delay', 'drive', 'density'].forEach(id => {
         const el = document.getElementById('sl-' + id);
         el.value = s[id];
