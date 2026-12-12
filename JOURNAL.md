@@ -3,6 +3,12 @@
 A running conversation between Al Hut and Claude about the pieces, the mixer as an instrument,
 the images, and what to publish. Newest first.
 
+## December 2026: screen films
+
+- 1 Dec and 12 Dec: two screen films of the mixer making a relaxing piece (for a festival and Vimeo), recorded in a
+  real browser window with the drawn cursor moved by hand, mixer WAV synced under the picture, gently mastered to -16 LUFS.
+- Al Hut, 12 Dec: no need to record video next time. Make the music only unless he asks for a film.
+
 ## 23 November 2026: textures vs melody, mastering
 
 - No pieces between 23 Oct and 23 Nov: the daily wake-ups never reached this conversation. Cause unknown.
