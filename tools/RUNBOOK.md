@@ -59,6 +59,9 @@ Image rules:
   - Leave out `Digital & AI` (AI images are not "his own work") unless he says otherwise. The Memory Man cover
     ("memorymanalbum_3000_final.jpg") is also fine.
 - Pass the subfolder name as `--image-folder` to publish.py.
+- If the image you chose is a frame of one of his GIFs (folders like `dissdat_gif`, `comicgiff`), use the GIF itself:
+  after publish.py, replace `pieces/<date>.jpg` with a 192 px square looping GIF of it (same frame timing; 100 ms per
+  frame when the GIF stores none) and point `image` at it in pieces.json. Al Hut asked for this on 12 Dec 2026.
 - Images aren't shared by link: download with the connector's `download_file_content`. The result is
   saved to a file; `jq -r .content <file> | base64 -d > "$S/<image name>.jpg"`. Keep the real name:
   publish.py stores the file stem as `image_name`. Look at it before using it.
