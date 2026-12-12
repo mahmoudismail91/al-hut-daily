@@ -1,5 +1,118 @@
 [
  {
+  "date": "2026-12-12",
+  "minutes": 6.2,
+  "mode": "AMBIENT",
+  "loops": "FULL",
+  "hop": 0,
+  "reverb": 0.52,
+  "delay": 0.25,
+  "drive": 0,
+  "file": "pieces/2026-12-12.mp3",
+  "folders": [
+   "Iris_samples",
+   "Rully_Voice_Maschines",
+   "ZoomRecordings",
+   "eveingguitar1",
+   "music_theory_practice"
+  ],
+  "sounds": [
+   "motion_voices_salam2_iris.wav",
+   "pad_iris1.wav",
+   "XhabarabotAmbiexRecordingambientchange2.wav",
+   "XhabarabotAmbiexRecordingmelodicchange7.wav",
+   "ZOOM0070.WAV",
+   "evening_guitar3.wav",
+   "evening_guitar8.wav",
+   "evening_guitar9.wav",
+   "ominispher_minorscale _C_improvisation10.wav",
+   "serum_improvisation c minor lush 01.wav"
+  ],
+  "analysis": {
+   "arc": [
+    -15.4,
+    -10.2,
+    -11.3,
+    -10.5,
+    -12.1,
+    -11.7,
+    -13.1,
+    -13.1,
+    -13.8,
+    -13.0,
+    -11.5,
+    -14.5,
+    -66.4
+   ],
+   "brightness": 845,
+   "noisiness": 0.014,
+   "peak": -1.6
+  },
+  "note": "Tonight's vibe, a Saturday night in December: evening guitar, Iris's 'salam' voices and pad, Omnisphere and lush C-minor Serum improvisations, Xhabarabot ambient and airport ambience from the Zoom. More reverb, a little echo, slow and steady; it settles in, floats at one quiet level and fades out.",
+  "image": "pieces/2026-12-12.jpg",
+  "image_name": "dissdat7",
+  "image_why": "A sleeping face under a purple night sky with an orange moon, reeds by the water: night, rest and a little travel, like the airport ambience under the voices.",
+  "image_folder": "dissdat_gif",
+  "rating": null
+ },
+ {
+  "date": "2026-12-01",
+  "minutes": 6.2,
+  "mode": "AMBIENT",
+  "loops": "FULL",
+  "hop": 0,
+  "reverb": 0.39,
+  "delay": 0.16,
+  "drive": 0,
+  "file": "pieces/2026-12-01.mp3",
+  "folders": [
+   "Iris_samples",
+   "Rully_Voice_Maschines",
+   "eveingguitar1",
+   "music_theory_practice"
+  ],
+  "sounds": [
+   "motion_pad_iris3.wav",
+   "pad_iris1.wav",
+   "pad_iris2.wav",
+   "XhabarabotAmbiexRecordingambient10.wav",
+   "XhabarabotAmbiexRecordingambient4.wav",
+   "XhabarabotAmbiexRecordingambient5.wav",
+   "evening_guitar14.wav",
+   "evening_guitar6.wav",
+   "evening_guitar7.wav",
+   "dorian key improvistion 02.wav",
+   "ominispher_minorscale _C_improvisation07.wav",
+   "ominispher_minorscale _C_improvisation08.wav"
+  ],
+  "analysis": {
+   "arc": [
+    -16.6,
+    -12.4,
+    -11.8,
+    -12.9,
+    -13.7,
+    -12.3,
+    -11.5,
+    -13.8,
+    -14.9,
+    -12.9,
+    -15.4,
+    -17.5,
+    -78.8
+   ],
+   "brightness": 466,
+   "noisiness": 0.009,
+   "peak": -1.7
+  },
+  "note": "Made on camera for the screen film: Iris pads, Omnisphere and Dorian improvisations, the evening guitar and soft Xhabarabot ambient recordings, whole loops with soft reverb. Calm, warm and the darkest, most tonal piece yet; it builds gently through the middle and the hand fades it to silence.",
+  "image": "pieces/2026-12-01.jpg",
+  "image_name": "ssss1",
+  "image_why": "An early line drawing: a dense black scribble cloud with long strands falling like slow rain over a small house, dark and gentle like the slow build.",
+  "image_folder": "illustrations_scan",
+  "rating": null
+ },
+ {
   "date": "2026-11-24",
   "minutes": 5,
   "mode": "AMBIENT",
