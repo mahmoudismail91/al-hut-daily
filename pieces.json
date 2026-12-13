@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-13",
+  "minutes": 5,
+  "mode": "AMBIENT",
+  "loops": "FULL",
+  "hop": 0,
+  "reverb": 0,
+  "delay": 0.32,
+  "drive": 0,
+  "file": "pieces/2026-12-13.mp3",
+  "folders": [
+   "Giri_performance",
+   "Voice_Recordings_Iphone",
+   "bentempi_day_experiment",
+   "newguitarrecordings"
+  ],
+  "sounds": [
+   "Syrian guys tram.wav",
+   "beat_bentempi_korgvolca15.wav",
+   "Electric stairs(1).wav",
+   "Ghader el zaman_ Giri sketch1.wav",
+   "Rotterdam celebration.wav",
+   "Ghader el zaman_ Giri sketch4.wav",
+   "Untitled3guitarmemoryman.wav",
+   "newguitarrecordin_boss_memoryman_1.wav"
+  ],
+  "analysis": {
+   "arc": [
+    -31.0,
+    -24.6,
+    -25.1,
+    -21.4,
+    -21.8,
+    -22.0,
+    -24.8,
+    -23.0,
+    -19.1,
+    -16.7
+   ],
+   "brightness": 722,
+   "noisiness": 0.015,
+   "peak": -3.5
+  },
+  "note": "Echo without reverb: Memory Man guitar and the Ghader el zaman Giri sketches over a Bentempi and Volca beat, with phone recordings from a tram, a Rotterdam celebration and electric stairs. It starts quiet, builds slowly and is fullest at the very end.",
+  "image": "pieces/2026-12-13.jpg",
+  "image_name": "img20260219_17065565",
+  "image_why": "A watercolour from this year: three small figures glowing like flames, walking under two yellow lights past a building, people out in the city like the tram, the celebration and the stairs.",
+  "image_folder": "scandrawings_new2026/edited",
+  "rating": null
+ },
+ {
   "date": "2026-12-12",
   "minutes": 6.2,
   "mode": "AMBIENT",
